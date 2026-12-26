@@ -460,7 +460,7 @@
 
     // Reveal the name only after the full greeting, at the same size.
     const nameReveal = prog(T, MESSAGE_START + MESSAGE_REVEAL_DUR, 1.5);
-    const name = 'MY LOVE LEONIEL';
+    const name = 'MY LOVE LEO';
     const nameCount = Math.min(name.length, Math.floor(nameReveal * name.length + 0.001));
     g.font = 'bold 88px monospace';
     g.shadowBlur = 25 * pulse;
